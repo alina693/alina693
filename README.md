@@ -1,16 +1,37 @@
-## Hi there 👋
+## Hi there 👋  I'm Alina Mary John
+Fourth-Year B.Tech Information Technology student passionate about Artificial Intelligence, Software Development, and building impactful solutions.
 
-<!--
-**alina693/alina693** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- Fourth-Year B.Tech student in Information Technology
+- Interested in Artificial Intelligence, Full-Stack Development, and Backend Development
+- Enjoy building AI-powered and real-world software applications
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Working On
+
+**Toureon – AI-Based Wearable for Tic Prediction and Suppression**
+
+## Tech Stack
+
+**Languages**
+
+Java • Python • C • SQL
+
+**Web**
+
+HTML • CSS • JavaScript • Node.js • FastAPI
+
+**AI**
+
+LangChain • LangGraph • AutoGen • RAG
+
+## Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alina%20Mary%20John-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/alina-john-20421a297)
+
+[![Email](https://img.shields.io/badge/Email-alinajohn138%40gmail.com-red?style=for-the-badge&logo=gmail)](mailto:alinajohn138@gmail.com)
+
+
+
+
+
